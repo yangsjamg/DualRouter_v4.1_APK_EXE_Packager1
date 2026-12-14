@@ -1,0 +1,11 @@
+{
+  "appId": "com.quant.dualrouter.v41",
+  "appName": "双路由量化v4.1",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
